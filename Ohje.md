@@ -113,6 +113,6 @@ Uuden kurssin luominen tapahtuu kaikkien kurssien sivun [http://mm.jamo.io/#/cou
 
 ![kuva](https://www.evernote.com/shard/s417/sh/22286805-9e11-454f-af39-d7fbe701c9b1/24027180a2d8259b3e2fabc274bae8c9/res/f8d98718-6015-459f-9493-81a50fc57599/skitch.png?resizeSmall&width=832)
 
-
-
 # Ohje opiskelijan näkymän käyttöön
+
+Ohje sivulla [https://github.com/mluukkai/mm-ilmo/wiki/Ohje-opiskelija](https://github.com/mluukkai/mm-ilmo/wiki/Ohje-opiskelija)
