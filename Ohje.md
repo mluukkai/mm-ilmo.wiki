@@ -15,12 +15,24 @@ Olemassaolevan kurssin sivulle pääsee klikkaamalla kurssin nimeä opettajan n�
 
 Kurssin näkymä sisältää 4 toiminnallisuutta. 
 
-Osallistujien listaaminen
-
+* Osallistujien listaaminen
 * Luentojen tiedot ja uuden luennon luominen
 * Yksittäisen opiskelijan ilmoittaminen kurssille
 * Opiskelijoiden ilmoittaminen WebOodi-excelin avulla
 
 Oletusarvoisesti mikään "toiminto" ei ole näkyvillä, toiminnot aktivoituvat toiminnon nimeä klikkaamalla.
+
+### Osallistujien lista
+
+Kurssille ilmoitettujen osallistujien listalle päästään klikkaamalla harmaassa laatikossa olevaa tekstiä “Participants”. 
+Laatikko laajenee klikattaessa osallistujien aakkostetuksi listaksi:
+
+![kuva](https://www.evernote.com/shard/s417/sh/c8902380-37db-4cf8-b38c-d4e3dd6dae7e/edd749399f5acf32cbf37c715cdae7e5/res/666460a6-c519-48b1-a3cd-34962480721a/skitch.png?resizeSmall&width=832)
+
+Opiskelijan rekisteröityessä luennolle, tulee luentoa vastaavaan sarakkeeseen X, viimeinen sarake kertoo läsnäolojen summan.
+
+Oletusarvoisesti näkymällä näytetään kaikki kurssille lisätyt opiskelijat. Laittamalla rasti kohtaan "show only students who have been present" saadaan lista rajoitettua niihin opiskelijoihin jotka ovat olleet läsnä vähintään kerran:
+
+![kuva](https://www.evernote.com/shard/s417/sh/1ae0dec3-21a2-4cdb-98bc-7d54b89a4f25/392910ca57390ce20fe2f56e799a75e2/res/3721b0d4-3d2c-4494-b07c-70c27ef36664/skitch.png) 
 
 ## Uuden kurssin luominen
