@@ -44,7 +44,6 @@ Luentojen listalle (ja uuden luennon luomistoimintoon) pääsee klikkaamalla har
 Laatikko laajenee klikattaessa seuraavasti:
 
 ![kuva](https://www.evernote.com/shard/s417/sh/e7847ba4-d84f-48cf-bec0-069a7d987e26/dce34f1cee8019f555b03b072b56fe01/res/9e943648-0309-4883-b953-3e59be3fa3b1/skitch.png?resizeSmall&width=832)
-## Uuden kurssin luominen
 
 Jos luento on merkitty _seminaariksi_, liittyy tilaisuuteen puhuja, opponentti ja puheenjohtaja.
 
@@ -53,5 +52,26 @@ Jos luento on merkitty _seminaariksi_, liittyy tilaisuuteen puhuja, opponentti j
 Klikkaamalla luennon päivämäärää avautuu yksittäisen luennon sivu:
 
 ![kuva](https://www.evernote.com/shard/s417/sh/7399694b-23a3-4a55-8bc0-96ab9b413c4d/6182333271d2bf8bc8bb83090dc5f8a4/res/bafa7cf1-bb25-402f-9dc3-1bb3e7382243/skitch.png?resizeSmall&width=832)
+
+Yksittäisen luennon sivulla on lista luennolle ilmoittautuneista opiskelijoisa. Lista päivittyy automaattisesti sitä mukaa kuin opiskelijat ilmottautuvat luennolle.
+
+Luenon sivun alalaidassa on kolme nappia:
+
+![kuva](https://www.evernote.com/shard/s417/sh/969349a6-cbb6-44f4-bc71-9734194ebc0f/ad65e97c995c9c11c36670ae34e00b0b/res/b9d3a799-7067-4e92-b9d8-01af4bb6fc58/skitch.png?resizeSmall&width=832)
+
+Näistä vasemmalla oleva (to course page) vie takaisin kurssin sivulle.
+
+Keskimäinen (to registration page) vie sivulle, jonka kautta opettaja voi milloin tahansa ilmoitta (esim. ilmoittautumisen unohtaneita) opiskelijoita luennolla läsnäolleeksi.
+
+Linkeistä oikeanpuolimmainen avaa näkymän, joka mahdollistaa luennon tietojen muokkaamisen. Näkymä on samanlainen kuin seuraavassa esiteltävä uuden luennon luomisnäkymä.
+
+### Luennon luominen
+
+Kurssin sivulla, luentojen näkymän toiminnon "Lectures" laajennettuna ollessa on mahdollisuus myös uusien luentojen ja seminaaritilaisuuksien luomiseen:
+
+![kuva](https://www.evernote.com/shard/s417/sh/eef1320e-4a31-4774-83d9-7cbe30195618/0322969aa9eb966cea4472819c46eea4/res/cd953086-80ba-492c-9617-9ead8ca9d425/skitch.png?resizeSmall&width=832)
+
+
+## Uuden kurssin luominen
 
 # Ohje opiskelijan näkymän käyttöön
