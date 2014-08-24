@@ -71,6 +71,12 @@ Kurssin sivulla, luentojen näkymän toiminnon "Lectures" laajennettuna ollessa 
 
 ![kuva](https://www.evernote.com/shard/s417/sh/eef1320e-4a31-4774-83d9-7cbe30195618/0322969aa9eb966cea4472819c46eea4/res/cd953086-80ba-492c-9617-9ead8ca9d425/skitch.png?resizeSmall&width=832)
 
+Klikattaessa tekstiä “Create a new...” avautuu luennon/seminaaritilaisuuden luomiseen tarkoitettu näkymä:
+
+![kuva](https://www.evernote.com/shard/s417/sh/ca735608-ccff-41ba-9738-8cd29c6901e2/9f59b45a098ac590db1b1a148654191c/res/750e7391-7bd4-49cf-8600-dbd5fc94f2ad/skitch.png?resizeSmall&width=832)
+
+Päivämäärä ja kellonaika on toistaiseksi annettava “amerikkalaisessa” formaatissa. Näkymän kautta voidaan myös määritellä tilaisuus seminaariksi. Jos tilaisuus on seminaari, on tilaisuudelle mahdollista antaa myös esitelmöijä (speaker), opponentti ja puheenjohtaja.
+
 
 ## Uuden kurssin luominen
 
