@@ -77,6 +77,35 @@ Klikattaessa tekstiä “Create a new...” avautuu luennon/seminaaritilaisuuden
 
 Päivämäärä ja kellonaika on toistaiseksi annettava “amerikkalaisessa” formaatissa. Näkymän kautta voidaan myös määritellä tilaisuus seminaariksi. Jos tilaisuus on seminaari, on tilaisuudelle mahdollista antaa myös esitelmöijä (speaker), opponentti ja puheenjohtaja.
 
+### Opiskelijoiden lisääminen kurssille
+
+Opiskelijoiden lisääminen tapahtuu pääsääntöisesti toiminnon kurssisivun toiminnon "Import students from WebOodi excel" avulla. 
+
+Ensin talletetaan oodista saatava ilmottautuneiden excel-muotoinen lista tietokoneelle.
+
+Klikatessa toiminnon nimeä avautuu näkymä jossa on 2 nappia, harmaa "choose files" ja sinen "Upload". 
+
+Painamalla "choose files"-nappia avautuu näkymä tietokoneen tiedostovalitsimeen. Näkymä on eri käyttöjärjestelmillä hieman erilainen. Seuraavassa kuva Macin näkymästä:
+
+![koe](https://www.evernote.com/shard/s417/sh/f9da59c2-4293-4c8c-8a37-cd15f43fa868/5efcb3230191792f386a25b11e2c6ae6/res/766c2487-26ff-4158-9a5f-fe85b5e449b9/skitch.png?resizeSmall&width=832)
+
+Näkymän kautta navigoidaan kansioon, jonne oodista saatu opiskelijalista on talletettuna. Klikataan tiedoston nimeä ja painetaan nappia "Open".
+
+Tiedoton valinnan jälkeen palataan kurssin näkymään. Valitun tiedoston nimi näkyy nyt napin "choose file" oikealla puolella: 
+
+![kuva](https://www.evernote.com/shard/s417/sh/3cc5ebfe-4109-4c3c-ba4d-304b0d3cbe8d/3af9a7e448a5960c3f4d149c4c22fccc/res/fceb6bc0-fa2e-4d73-9776-437eb41ed701/skitch.png?resizeSmall&width=832)
+
+Painettaessa "Upload" excel-tiedostossa olevat opiskelijat rekisteröityvät kurssille.
+
+Jos tiedosto sisältää jo kurssille aiemmin rekisteröityjä opiskelijoita, jätetään nämä huomioimatta. Jos opiskelijoiden listan sisältämä excel-tedosto päivittyy, voi tiedoston "uploadata" uudelleen, ja ainoastaan uudet exceliin lisätyt opiskelijat liitetään kurssille, "päällekkäisilmoittautumisia" ei siis tapahdu.
+
+### Yksittäisen opiskelijan lisääminen kurssille
+
+Opiskelijoita voi lisätä kurssille myös yksittäin toiminnon "Register a student" kautta:
+
+![kuva](https://www.evernote.com/shard/s417/sh/a60cd5aa-ac70-4437-b683-5fdc215d8451/c015f37eed07f4ee6c43cf4d5a4bc9ef/res/36e4bff1-70c2-4064-97b9-e7d0345ae35c/skitch.png?resizeSmall&width=832)
+
+Opiskelijanumero tulee syöttää ilman etunollaa. 
 
 ## Uuden kurssin luominen
 
