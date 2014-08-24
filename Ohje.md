@@ -109,4 +109,10 @@ Opiskelijanumero tulee syöttää ilman etunollaa.
 
 ## Uuden kurssin luominen
 
+Uuden kurssin luominen tapahtuu kaikkien kurssien sivun [http://mm.jamo.io/#/courses](http://mm.jamo.io/#/courses) kautta, laajentamalla näkymä "create a new course", syöttämällä kurssin tiedot ja painamalla "create":
+
+![kuva](https://www.evernote.com/shard/s417/sh/22286805-9e11-454f-af39-d7fbe701c9b1/24027180a2d8259b3e2fabc274bae8c9/res/f8d98718-6015-459f-9493-81a50fc57599/skitch.png?resizeSmall&width=832)
+
+
+
 # Ohje opiskelijan näkymän käyttöön
