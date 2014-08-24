@@ -46,4 +46,12 @@ Laatikko laajenee klikattaessa seuraavasti:
 ![kuva](https://www.evernote.com/shard/s417/sh/e7847ba4-d84f-48cf-bec0-069a7d987e26/dce34f1cee8019f555b03b072b56fe01/res/9e943648-0309-4883-b953-3e59be3fa3b1/skitch.png?resizeSmall&width=832)
 ## Uuden kurssin luominen
 
+Jos luento on merkitty _seminaariksi_, liittyy tilaisuuteen puhuja, opponentti ja puheenjohtaja.
+
+### Luennon sivu
+
+Klikkaamalla luennon päivämäärää avautuu yksittäisen luennon sivu:
+
+![kuva](https://www.evernote.com/shard/s417/sh/7399694b-23a3-4a55-8bc0-96ab9b413c4d/6182333271d2bf8bc8bb83090dc5f8a4/res/bafa7cf1-bb25-402f-9dc3-1bb3e7382243/skitch.png?resizeSmall&width=832)
+
 # Ohje opiskelijan näkymän käyttöön
