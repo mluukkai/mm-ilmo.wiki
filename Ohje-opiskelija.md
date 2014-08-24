@@ -2,7 +2,9 @@
 
 Opiskelijan ilmoittautumisnäkymään pääsee menemällä osoitteeseen [http://ilmo.herokuapp.com/](http://ilmo.herokuapp.com/) ja valitsemalla kurssin.
 
-Opiskelijoille voidaan myös antaa kurssin ilmoittautumissivun suora osoite. Esim. "AGTEK-seminaarit 2014-2015" suora osoite on [http://ilmo.herokuapp.com/#/courses/53df516d0f102502003e975f/register](http://ilmo.herokuapp.com/#/courses/53df516d0f102502003e975f/register). Suorat osoitteet ovat ikävän pitkiä. [Tinyurl](http://tinyurl.com/)-sivuston avulla on kuitenkin helppo luoda vaihtoehtoiset, ihmisystävällisemmässä muodossa olevat osoitteet.
+Opiskelijoille voidaan myös antaa kurssin ilmoittautumissivun suora osoite. Esim. "AGTEK-seminaarit 2014-2015" suora osoite on [http://ilmo.herokuapp.com/#/courses/53df516d0f102502003e975f/register](http://ilmo.herokuapp.com/#/courses/53df516d0f102502003e975f/register). 
+
+Suorat osoitteet ovat ikävän pitkiä. [Tinyurl](http://tinyurl.com/)-sivuston avulla on kuitenkin helppo luoda vaihtoehtoiset, ihmisystävällisemmässä muodossa olevat osoitteet.
 
 Syksyn kurssien ilmoittautumissivut löytyvät nyt vaihtoehtoisista osoitteista
 
