@@ -1,4 +1,4 @@
-# Nopea ohje opettajan näkymän käyttöön
+# Ohje opettajan näkymän käyttöön
 
 Opettajan näkymän osoite on  [http://mm.jamo.io/#/courses](http://mm.jamo.io/#/courses)
 toistaiseksi opettajan näkymän pääsee kuka tahansa oikean osoitteen arvaamalla. Muutan tämän kuitenkin lähiaikoina.
@@ -35,4 +35,15 @@ Oletusarvoisesti näkymällä näytetään kaikki kurssille lisätyt opiskelijat
 
 ![kuva](https://www.evernote.com/shard/s417/sh/1ae0dec3-21a2-4cdb-98bc-7d54b89a4f25/392910ca57390ce20fe2f56e799a75e2/res/3721b0d4-3d2c-4494-b07c-70c27ef36664/skitch.png) 
 
+Klikkaamalla tekstiä "Participants" uudelleen, opiskelijoiden lista piilottuu.
+
+### Luentojen lista
+
+Luentojen listalle (ja uuden luennon luomistoimintoon) pääsee klikkaamalla harmaassa laatikossa olevaa tekstiä "Lectures".
+ 
+Laatikko laajenee klikattaessa seuraavasti:
+
+![kuva](https://www.evernote.com/shard/s417/sh/e7847ba4-d84f-48cf-bec0-069a7d987e26/dce34f1cee8019f555b03b072b56fe01/res/9e943648-0309-4883-b953-3e59be3fa3b1/skitch.png?resizeSmall&width=832)
 ## Uuden kurssin luominen
+
+# Ohje opiskelijan näkymän käyttöön
