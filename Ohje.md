@@ -1,7 +1,7 @@
 # Ohje opettajan näkymän käyttöön
 
 Opettajan näkymän osoite on  [http://mm.jamo.io/#/courses](http://mm.jamo.io/#/courses)
-toistaiseksi opettajan näkymän pääsee kuka tahansa oikean osoitteen arvaamalla. Muutan tämän kuitenkin lähiaikoina.
+toistaiseksi opettajan näkymän pääsee kuka tahansa oikean osoitteen arvaamalla. Yksittäisen kurssin tietoihin pääsee kuitenkin ainoastaan oikean käyttäjätunnuksen ja salasanan syöttämällä.
 
 Opettajan näkymä listaa olemassaolevat kurssit sekä tarjoaa mahdollisuuden uuden kurssin luomiseen:
 
@@ -9,7 +9,11 @@ Opettajan näkymä listaa olemassaolevat kurssit sekä tarjoaa mahdollisuuden uu
 
 ## Olemassaolevan kurssin sivu
 
-Olemassaolevan kurssin sivulle pääsee klikkaamalla kurssin nimeä opettajan näkymässä. Seuraavassa esimerkkinä kevään 2014 seminaarikurssin sivu:
+Olemassaolevan kurssin sivulle pääsee klikkaamalla kurssin nimeä opettajan näkymässä. 
+
+Sivulle mentäessä kysytään käyttäjätunnusta ja salasanaa.
+
+Seuraavassa esimerkkinä kevään 2014 seminaarikurssin sivu:
  
 ![kuva](https://www.evernote.com/shard/s417/sh/aeb11b35-bd8f-40e2-acf0-010c8a889071/618c27dce2b8521c2e98330918651099/res/960a5519-72ac-4bc1-a3d3-4d5a5b7c0922/skitch.png?resizeSmall&width=832)
 
