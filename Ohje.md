@@ -84,25 +84,27 @@ Näkymän kautta voidaan myös määritellä tilaisuus seminaariksi klikkaamalla
 
 ### esitelmöijän, opponentin ja puheenjohtajan lisääminen seminaarin
 
-Jos tilaisuus on seminaari, on tilaisuudelle mahdollista määritellä esitelmöijä (speaker), opponentti ja puheenjohtaja.
+Jos tilaisuus on seminaari, on tilaisuudelle mahdollista määritellä "henkilökunta" eli esitelmöijä (speaker), opponentti ja puheenjohtaja.
 
-Kun tilaisuus on määritelty seminaariksi, avautuu mahdollisuus seminaari"henkilökunnan" lisäämiseen:
+Kun tilaisuus on määritelty seminaariksi, avautuu mahdollisuus seminaarihenkilökunnan lisäämiseen:
 
 ![](https://github.com/mluukkai/mm-ilmo/raw/master/img/seminar-creation1.png)
 
-Seminaarihenkilökuntaan kuuluvat voivat olla joko kurssille rekisteröityjä opiskelijoita tai kurssille rekisteröimättömiä henkilöitä. Tietojen syöttäminen alotetaan valitsemalla kumpaan kategoriaan määriteltävä henkilö kuuluu. Esim. seuraavassa on määritelty, että esitelmöijä (speaker) on opiskelija. 
+Seminaarihenkilökuntaan kuuluvat voivat olla joko kurssille rekisteröityjä opiskelijoita tai kurssille rekisteröimättömiä henkilöitä. Tietojen syöttäminen alotetaan valitsemalla kumpaan kategoriaan määriteltävä henkilö kuuluu. 
 
-Puhujaksi kurssille rekisteröity opiskelija:
+Seuraavassa on määritelty, että esitelmöijä (speaker) on opiskelija:
 
 ![](https://github.com/mluukkai/mm-ilmo/raw/master/img/seminar-creation2.png)
 
 Kun hakukenttän kirjoitetaan riittävä määrä kirjaimia opiskelijan nimestä, tulee nimi valittavaksi painamalla "select as speaker"-painiketta.
 
-Seuraavassa puheenjohtajaksi lisätään kurssille rekisteröimätön henkilö
+Seuraavassa puheenjohtajaksi lisätään kurssille rekisteröimätön henkilö:
 
-![](https://github.com/mluukkai/mm-ilmo/raw/master/img/seminar-creation3.png)
+![](https://github.com/mluukkai/mm-ilmo/raw/master/img/seminar-creation3a.png)
 
 tässä tapauksessa henkilön nimi kirjoitetaan kokonaisuudessaan kenttään ja tallennetaan painamalla "add as chair"-painiketta.
+
+Jos seminaarihenkilöstöä ei vielä tiedetä kokonaisuudessaan tilaisuutta luotaessa, voidaan puuttuva henkilöstö lisätä myöhemmin [luennon sivun](https://github.com/mluukkai/mm-ilmo/wiki/Ohje#luennon-sivu) kautta.
 
 ### Opiskelijoiden lisääminen kurssille
 
