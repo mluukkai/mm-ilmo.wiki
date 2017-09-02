@@ -88,6 +88,16 @@ Jos tilaisuus on seminaari, on tilaisuudelle mahdollista määritellä esitelmö
 
 Painettaessa edellisessä kuvassa 
 
+![](https://github.com/mluukkai/mm-ilmo/raw/master/img/seminar-creation1.png)
+
+Puhujaksi kurssille rekisteröity opiskelija
+
+![](https://github.com/mluukkai/mm-ilmo/raw/master/img/seminar-creation2.png)
+
+Puheenjohtajaksi lisätään kurssille rekisteröimätön henkilö
+
+![](https://github.com/mluukkai/mm-ilmo/raw/master/img/seminar-creation3.png)
+
 ### Opiskelijoiden lisääminen kurssille
 
 Opiskelijoiden lisääminen tapahtuu pääsääntöisesti toiminnon kurssisivun toiminnon "Import students from WebOodi excel" avulla. 
@@ -129,10 +139,6 @@ Uuden kurssin luominen tapahtuu kaikkien kurssien sivun [http://mm.jamo.io/#/cou
 Opiskelijan ilmoittautumisnäkymään pääsee menemällä osoitteeseen [http://ilmo.herokuapp.com/](http://ilmo.herokuapp.com/) ja valitsemalla kurssin.
 
 Opiskelijoille voidaan myös antaa kurssin ilmoittautumissivun suora osoite. Esim. "AGTEK-seminaarit 2014-2015" suora osoite on [http://ilmo.herokuapp.com/#/courses/53df516d0f102502003e975f/register](http://ilmo.herokuapp.com/#/courses/53df516d0f102502003e975f/register). Suorat osoitteet ovat ikävän pitkiä. [Tinyurl](http://tinyurl.com/)-sivuston avulla on kuitenkin helppo luoda vaihtoehtoiset, ihmisystävällisemmässä muodossa olevat osoitteet.
-
-Syksyn kurssien ilmoittautumissivut löytyvät nyt vaihtoehtoisista osoitteista
-
-[http://tinyurl.com/agtek2014-15](http://tinyurl.com/agtek2014-15) ja [http://tinyurl.com/maat300-2014](http://tinyurl.com/maat300-2014)
 
 Opiskelijan näkymä on yksinkertainen:
 
