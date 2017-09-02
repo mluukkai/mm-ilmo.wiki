@@ -104,7 +104,9 @@ Seuraavassa puheenjohtajaksi lisätään kurssille rekisteröimätön henkilö:
 
 tässä tapauksessa henkilön nimi kirjoitetaan kokonaisuudessaan kenttään ja tallennetaan painamalla "add as chair"-painiketta.
 
-Jos seminaarihenkilöstöä ei vielä tiedetä kokonaisuudessaan tilaisuutta luotaessa, voidaan puuttuva henkilöstö lisätä myöhemmin [luennon sivun](https://github.com/mluukkai/mm-ilmo/wiki/Ohje#luennon-sivu) kautta.
+Jos seminaarihenkilökuntaa ei vielä tiedetä kokonaisuudessaan tilaisuutta luotaessa, voidaan puuttuva henkilö lisätä myöhemmin [luennon sivun](https://github.com/mluukkai/mm-ilmo/wiki/Ohje#luennon-sivu) kautta.
+
+Määriteltyjä henkilöitä on myös mahdollista vaihtaa sekä luomissivulla että luennon sivun näkymästä painamalla henkilön kohdalla olevaa "change"-painiketta.
 
 ### Opiskelijoiden lisääminen kurssille
 
