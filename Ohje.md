@@ -98,9 +98,11 @@ Puhujaksi kurssille rekisteröity opiskelija:
 
 Kun hakukenttän kirjoitetaan riittävä määrä kirjaimia opiskelijan nimestä, tulee nimi valittavaksi painamalla "select as speaker"-painiketta.
 
-Puheenjohtajaksi lisätään kurssille rekisteröimätön henkilö
+Seuraavassa puheenjohtajaksi lisätään kurssille rekisteröimätön henkilö
 
 ![](https://github.com/mluukkai/mm-ilmo/raw/master/img/seminar-creation3.png)
+
+tässä tapauksessa henkilön nimi kirjoitetaan kokonaisuudessaan kenttään ja tallennetaan painamalla "add as chair"-painiketta.
 
 ### Opiskelijoiden lisääminen kurssille
 
