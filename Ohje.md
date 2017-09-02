@@ -86,13 +86,17 @@ Näkymän kautta voidaan myös määritellä tilaisuus seminaariksi klikkaamalla
 
 Jos tilaisuus on seminaari, on tilaisuudelle mahdollista määritellä esitelmöijä (speaker), opponentti ja puheenjohtaja.
 
-Painettaessa edellisessä kuvassa 
+Kun tilaisuus on määritelty seminaariksi, avautuu mahdollisuus seminaari"henkilökunnan" lisäämiseen:
 
 ![](https://github.com/mluukkai/mm-ilmo/raw/master/img/seminar-creation1.png)
 
-Puhujaksi kurssille rekisteröity opiskelija
+Seminaarihenkilökuntaan kuuluvat voivat olla joko kurssille rekisteröityjä opiskelijoita tai kurssille rekisteröimättömiä henkilöitä. Tietojen syöttäminen alotetaan valitsemalla kumpaan kategoriaan määriteltävä henkilö kuuluu. Esim. seuraavassa on määritelty, että esitelmöijä (speaker) on opiskelija. 
+
+Puhujaksi kurssille rekisteröity opiskelija:
 
 ![](https://github.com/mluukkai/mm-ilmo/raw/master/img/seminar-creation2.png)
+
+Kun hakukenttän kirjoitetaan riittävä määrä kirjaimia opiskelijan nimestä, tulee nimi valittavaksi painamalla "select as speaker"-painiketta.
 
 Puheenjohtajaksi lisätään kurssille rekisteröimätön henkilö
 
