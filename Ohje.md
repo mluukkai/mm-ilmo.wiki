@@ -77,9 +77,16 @@ Kurssin sivulla, luentojen näkymän toiminnon "Lectures" laajennettuna ollessa 
 
 Klikattaessa tekstiä “Create a new...” avautuu luennon/seminaaritilaisuuden luomiseen tarkoitettu näkymä:
 
-![kuva](https://www.evernote.com/shard/s417/sh/ca735608-ccff-41ba-9738-8cd29c6901e2/9f59b45a098ac590db1b1a148654191c/res/750e7391-7bd4-49cf-8600-dbd5fc94f2ad/skitch.png?resizeSmall&width=832)
+![](https://github.com/mluukkai/mm-ilmo/raw/master/img/lecture-creation.png)
+Päivämäärä ja kellonaika on toistaiseksi annettava “amerikkalaisessa” formaatissa yyyy-mm-dd eli esim syyskuun 1 vuonna 2017 annettaisiin muodossa 2017-09-01
 
-Päivämäärä ja kellonaika on toistaiseksi annettava “amerikkalaisessa” formaatissa. Näkymän kautta voidaan myös määritellä tilaisuus seminaariksi. Jos tilaisuus on seminaari, on tilaisuudelle mahdollista antaa myös esitelmöijä (speaker), opponentti ja puheenjohtaja.
+Näkymän kautta voidaan myös määritellä tilaisuus seminaariksi klikkaamalla nuolen osoittamasta valinnasta.
+
+### esitelmöijän, opponentin ja puheenjohtajan lisääminen seminaarin
+
+Jos tilaisuus on seminaari, on tilaisuudelle mahdollista määritellä esitelmöijä (speaker), opponentti ja puheenjohtaja.
+
+Painettaessa edellisessä kuvassa 
 
 ### Opiskelijoiden lisääminen kurssille
 
