@@ -1,6 +1,6 @@
 # Ohje opettajan näkymän käyttöön
 
-Opettajan näkymän osoite on  [https://ilmo.herokuapp.com/#/courses](https://ilmo.herokuapp.com/#/courses)
+Opettajan näkymän osoite on <https://viikki-ilmo.herokuapp.com/#/courses>
 toistaiseksi opettajan näkymän pääsee kuka tahansa oikean osoitteen arvaamalla. Yksittäisen kurssin tietoihin pääsee kuitenkin ainoastaan oikean käyttäjätunnuksen ja salasanan syöttämällä.
 
 Opettajan näkymä listaa olemassaolevat kurssit sekä tarjoaa mahdollisuuden uuden kurssin luomiseen:
